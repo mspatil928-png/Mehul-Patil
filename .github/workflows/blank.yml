@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Golden Swadisht Tea</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;background:#0b3d2e;color:white;text-align:center;margin:0}
+.container{padding:20px}
+img{max-width:90%;border-radius:10px}
+.btn{display:inline-block;background:#d4af37;color:black;padding:12px 20px;
+text-decoration:none;border-radius:5px;margin-top:15px;font-weight:bold}
+.card{background:#145a32;margin:15px;padding:15px;border-radius:10px}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Golden Swadisht Tea</h1>
+<p>Kadak Swad, Golden Quality ☕</p>
+
+<img src="your-image1.jpg">
+
+<div class="card">
+<h3>Available Packs</h3>
+<p>100g – ₹25</p>
+<p>250g – ₹60</p>
+<p>500g – ₹110</p>
+<p>1kg – ₹220</p>
+</div>
+
+<a class="btn" href="https://wa.me/916355551054?text=I want to order Golden Swadisht Tea">
+Order on WhatsApp
+</a>
+
+</div>
+
+</body>
+</html>
